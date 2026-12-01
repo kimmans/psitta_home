@@ -36,6 +36,11 @@ export const metadata: Metadata = {
       "프시타(Psitta)는 설명 가능한 AI를 만드는 데이터 AX 기업입니다. 데이터 정제(Quaker), 정확도 높은 RAG(Conure), 자사 온프레미스 AX 서비스 개발(Caique), AI 취약점 진단(Cockatoo).",
     images: ["/og.png"],
   },
+  verification: {
+    other: {
+      "naver-site-verification": "0b5e80d98773987873530f03b9fc46dd28adb8a4",
+    },
+  },
   icons: {
     icon: "/favicon.ico",
     apple: "/logo.png",
