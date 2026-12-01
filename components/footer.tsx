@@ -16,9 +16,9 @@ const navSections = [
   {
     title: "서비스",
     links: [
-      { label: "Quaker · 데이터 정제", href: "#services" },
-      { label: "Conure · RAG", href: "#services" },
-      { label: "Caique · AI 모델 개발", href: "#services" },
+      { label: "Quaker 퀘이커 · 데이터 정제", href: "#services" },
+      { label: "Conure 코뉴어 · RAG", href: "#services" },
+      { label: "Caique 카이큐 · AI 모델 개발", href: "#services" },
     ],
   },
 ];

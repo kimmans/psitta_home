@@ -17,6 +17,7 @@ const services = [
   {
     icon: DatabaseZap,
     name: "Quaker",
+    nameKo: "퀘이커",
     title: "AI-Ready 데이터 정제",
     description:
       "흩어진 사내·조직 데이터를 AI가 읽을 수 있는 구조로 다시 짓습니다. 중복은 걷어내고, 모자란 데이터는 합성해 채웁니다.",
@@ -27,6 +28,7 @@ const services = [
   {
     icon: MessageSquareQuote,
     name: "Conure",
+    nameKo: "코뉴어",
     title: "정확도 높은 답변, RAG",
     description:
       "조직의 문서와 데이터에서 근거를 찾아 답합니다. 답변마다 출처를 함께 보여 주기 때문에 왜 그렇게 답했는지 확인할 수 있습니다.",
@@ -37,6 +39,7 @@ const services = [
   {
     icon: BrainCircuit,
     name: "Caique",
+    nameKo: "카이큐",
     title: "AI 모델 개발",
     description:
       "상용·폐쇄형 모델을 고객 환경에 탑재하고, 조직 데이터로 파인튜닝해 우리 일에 맞는 모델을 만듭니다. 데이터는 밖으로 나가지 않습니다.",
@@ -215,7 +218,8 @@ export default function ServicesSection() {
                     <div className="flex-1 space-y-3">
                       <div className="space-y-1">
                         <p className="text-[#7FD67F] font-semibold text-sm tracking-wide">
-                          {service.name}
+                          {service.name}{" "}
+                          <span className="text-[#7FD67F]/60 font-medium">{service.nameKo}</span>
                         </p>
                         <h3 className="text-white font-bold text-xl leading-snug">
                           {service.title}
