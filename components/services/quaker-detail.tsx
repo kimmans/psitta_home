@@ -29,28 +29,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-const ACCENT = "#7FD67F";
-const ease = [0.25, 0.46, 0.45, 0.94] as const;
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 28 },
-  visible: (i: number = 0) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: i * 0.1, duration: 0.6, ease },
-  }),
-};
-
-function SectionLabel({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex items-center gap-3 mb-6">
-      <span className="w-8 h-0.5 bg-[#7FD67F]" />
-      <span className="text-[#7FD67F] text-sm font-semibold tracking-[0.2em] uppercase">
-        {children}
-      </span>
-    </div>
-  );
-}
+import { ACCENT, ease, fadeUp, SectionLabel } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
@@ -834,7 +813,7 @@ export default function QuakerDetail() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-5">
             <Link
-              href="/#services"
+              href="/services/conure"
               className="group rounded-2xl border border-white/10 bg-white/[0.03] p-8 hover:border-[#7FD67F]/30 transition-colors"
             >
               <p className="text-white/40 text-xs font-semibold tracking-[0.18em] uppercase mb-3">Next · Service 02</p>

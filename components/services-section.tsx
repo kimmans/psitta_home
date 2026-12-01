@@ -37,6 +37,7 @@ const services = [
     tag: "RAG",
     highlights: ["사내 지식 검색", "출처 기반 답변", "답변 정확도 평가"],
     footer: "Service 02",
+    href: "/services/conure",
   },
   {
     icon: BrainCircuit,
