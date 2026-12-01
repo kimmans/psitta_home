@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import ScrollToTopOnLoad from "@/components/scroll-to-top-on-load";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.psitta.co.kr"),
   alternates: {
     canonical: "/",
   },
-  title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+  title: "프시타(Psitta)",
   description:
-    "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅. 프시타(Psittacus Intelligence).",
-  keywords: ["농업AI", "축산AI", "양계 농장 관리 시스템", "스마트팜", "시설작물 병해충 진단", "PsittaScan", "FDE", "농업 온톨로지", "AI 리터러시 교육", "AI 모델 품질 컨설팅", "psitta.app"],
+    "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
+  keywords: ["데이터 AX", "AX", "설명 가능한 AI", "XAI", "데이터 정제", "합성 데이터", "RAG", "폐쇄형 LLM", "온프레미스 AI", "파인튜닝", "FDE", "Quaker", "Conure", "Caique"],
   openGraph: {
-    title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+    title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅. 프시타(Psittacus Intelligence).",
+      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
     type: "website",
     locale: "ko_KR",
     url: "https://www.psitta.co.kr",
@@ -29,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+    title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅.",
+      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
     images: ["/og.png"],
   },
   icons: {
@@ -48,6 +49,7 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <body className="antialiased">
+        <ScrollToTopOnLoad />
         {children}
       </body>
     </html>

@@ -2,6 +2,7 @@
 
 import { Separator } from "@/components/ui/separator";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 const navSections = [
   {
@@ -16,18 +17,24 @@ const navSections = [
   {
     title: "서비스",
     links: [
-      { label: "지능형 양계 농장 관리 시스템", href: "#services" },
-      { label: "시설작물 병해충 진단 PsittaScan", href: "#services" },
-      { label: "FDE 맞춤형 온톨로지 구축", href: "#services" },
-      { label: "AI 리터러시 교육 · 품질 컨설팅", href: "#services" },
+      { label: "Quaker 퀘이커 · 데이터 정제", href: "/services/quaker" },
+      { label: "Conure 코뉴어 · RAG", href: "/services/conure" },
+      { label: "Caique 카이큐 · 온프레미스 AX 서비스", href: "/services/caique" },
+      { label: "Cockatoo 코카투 · AI 취약점 진단", href: "/services/cockatoo" },
     ],
   },
 ];
 
 export default function Footer() {
+  const router = useRouter();
   const handleNavClick = (href: string) => {
+    if (href.startsWith("/")) {
+      router.push(href);
+      return;
+    }
     const el = document.querySelector(href);
     if (el) el.scrollIntoView({ behavior: "smooth" });
+    else router.push(`/${href}`);
   };
 
   return (

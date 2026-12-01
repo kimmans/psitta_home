@@ -3,53 +3,54 @@
 import { useRef } from "react";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import {
-  ScanEye,
-  Warehouse,
-  Network,
-  GraduationCap,
+  DatabaseZap,
+  MessageSquareQuote,
+  BrainCircuit,
   ArrowUpRight,
   MapPin,
   Layers,
   Code2,
+  ShieldAlert,
 } from "lucide-react";
+import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 
 const services = [
   {
-    icon: Warehouse,
-    title: "지능형 양계 농장 관리 시스템",
+    icon: DatabaseZap,
+    name: "Quaker",
+    nameKo: "퀘이커",
+    title: "AI-Ready 데이터 정제",
     description:
-      "현장에서 모국어 음성으로 말하면 생산·폐사·출하가 기록되고, 입고부터 출하까지 하나의 로트(LOT)로 이어집니다.",
-    tag: "Livestock AI",
-    highlights: ["STT 음성 입력", "LOT 이력 자동 연결", "HACCP·이력제 서식 자동화"],
-    footer: "사업영역 01",
+      "흩어진 사내·조직 데이터를 AI가 읽을 수 있는 구조로 다시 짓습니다. 중복은 걷어내고, 모자란 데이터는 합성해 채웁니다.",
+    tag: "Data",
+    highlights: ["AI 리더블 변환", "중복 데이터 제거", "부족한 데이터 합성", "데이터 클리닝"],
+    footer: "Service 01",
+    href: "/services/quaker",
   },
   {
-    icon: ScanEye,
-    title: "시설작물 병해충 진단 PsittaScan",
+    icon: MessageSquareQuote,
+    name: "Conure",
+    nameKo: "코뉴어",
+    title: "정확도 높은 답변, RAG",
     description:
-      "사진 한 장으로 잎과 열매를 동시에 판독해 병해충을 진단하고, 농진청 공식 매뉴얼에 따른 방제 처방까지 안내합니다.",
-    tag: "Vision AI",
-    highlights: ["병해충 이미지 진단", "숙성도·출하등급 판정", "농사로 농약정보 연동"],
-    footer: "사업영역 02",
+      "조직의 문서와 데이터에서 근거를 찾아 답합니다. 답변마다 출처를 함께 보여 주기 때문에 왜 그렇게 답했는지 확인할 수 있습니다.",
+    tag: "RAG",
+    highlights: ["사내 지식 검색", "출처 기반 답변", "답변 정확도 평가"],
+    footer: "Service 02",
+    href: "/services/conure",
   },
   {
-    icon: Network,
-    title: "FDE 맞춤형 온톨로지 구축",
+    icon: BrainCircuit,
+    name: "Caique",
+    nameKo: "카이큐",
+    title: "자사 온프레미스 AX 서비스 개발",
     description:
-      "전문 FDE가 현장에 들어가 고객의 데이터와 암묵지를 AI가 읽을 수 있는 구조로 재설계합니다.",
-    tag: "Data Engineering",
-    highlights: ["고객 데이터 정제·통합", "도메인 온톨로지 설계", "설명 가능한 의사결정"],
-    footer: "사업영역 03",
-  },
-  {
-    icon: GraduationCap,
-    title: "AI 리터러시 교육 · 품질 컨설팅",
-    description:
-      "현장 종사자가 직접 다뤄보는 실습형 AI 교육과, 구축된 AI 모델의 품질을 점검하는 컨설팅을 제공합니다.",
-    tag: "EdTech",
-    highlights: ["실습형 AI 교육", "psitta.app 웹 실습 도구", "AI 모델 품질 컨설팅"],
-    footer: "psitta.app",
+      "조직 내부 서버에 AI 모델을 탑재하고, 그 위에서 실제 업무에 쓰는 AX 서비스를 만들어 운영합니다. 데이터는 회사 밖으로 나가지 않습니다.",
+    tag: "On-prem AX",
+    highlights: ["온프레미스 모델 탑재", "업무 맞춤 AX 서비스", "도메인 파인튜닝", "운영 · 모니터링"],
+    footer: "Service 03",
+    href: "/services/caique",
   },
 ];
 
@@ -165,9 +166,9 @@ export default function ServicesSection() {
             transition={{ delay: 0.1, duration: 0.6 }}
           >
             <h2 className="text-3xl lg:text-5xl font-bold text-white leading-tight">
-              도메인 데이터 기반
+              데이터에서 답변까지,
               <br />
-              <span className="text-[#7FD67F]">AI 서비스 구축</span>
+              <span className="text-[#7FD67F]">설명 가능한 AI</span>
             </h2>
           </motion.div>
           <motion.p
@@ -176,28 +177,19 @@ export default function ServicesSection() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-white/50 max-w-sm lg:text-right text-base leading-relaxed"
           >
-            고객 현장에 전문 FDE가 직접 들어가
+            전문 FDE가 고객 현장에 직접 들어가
             <br />
-            당신의 데이터에 맞는 맞춤형 AI를 설계합니다.
+            데이터 정제부터 모델 개발까지 함께 만듭니다.
           </motion.p>
         </div>
 
         {/* Cards grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, i) => {
             const Icon = service.icon;
-            return (
-              <motion.div
-                key={service.title}
-                custom={i}
-                variants={cardVariants}
-                initial="hidden"
-                animate={inView ? "visible" : "hidden"}
-                whileHover={{ y: -4 }}
-                transition={{ type: "spring", stiffness: 300, damping: 20 }}
-              >
+            const card = (
                 <Card
-                  className="h-full border-0 rounded-2xl overflow-hidden group cursor-default"
+                  className={`h-full border-0 rounded-2xl overflow-hidden group ${service.href ? "cursor-pointer" : "cursor-default"}`}
                   style={{ background: "rgba(255,255,255,0.04)", backdropFilter: "blur(8px)" }}
                 >
                   <div
@@ -220,9 +212,15 @@ export default function ServicesSection() {
 
                     {/* Title + Description */}
                     <div className="flex-1 space-y-3">
-                      <h3 className="text-white font-bold text-xl leading-snug">
-                        {service.title}
-                      </h3>
+                      <div className="space-y-1">
+                        <p className="text-[#7FD67F] font-semibold text-sm tracking-wide">
+                          {service.name}{" "}
+                          <span className="text-[#7FD67F]/60 font-medium">{service.nameKo}</span>
+                        </p>
+                        <h3 className="text-white font-bold text-xl leading-snug">
+                          {service.title}
+                        </h3>
+                      </div>
                       <p className="text-white/55 text-sm leading-relaxed">
                         {service.description}
                       </p>
@@ -242,17 +240,77 @@ export default function ServicesSection() {
 
                     {/* Footer link */}
                     <div className="pt-2 border-t border-white/8 flex items-center justify-between">
-                      <span className="text-xs text-white/30">{service.footer}</span>
+                      <span className="text-xs text-white/30">{service.href ? "자세히 보기" : service.footer}</span>
                       <div className="w-7 h-7 rounded-full bg-white/5 group-hover:bg-[#7FD67F]/20 flex items-center justify-center transition-colors">
                         <ArrowUpRight size={14} className="text-white/30 group-hover:text-[#7FD67F] transition-colors" />
                       </div>
                     </div>
                   </CardContent>
                 </Card>
+            );
+            return (
+              <motion.div
+                key={service.name}
+                custom={i}
+                variants={cardVariants}
+                initial="hidden"
+                animate={inView ? "visible" : "hidden"}
+                whileHover={{ y: -4 }}
+                transition={{ type: "spring", stiffness: 300, damping: 20 }}
+              >
+                {service.href ? (
+                  <Link href={service.href} className="block h-full" aria-label={`${service.name} 서비스 자세히 보기`}>
+                    {card}
+                  </Link>
+                ) : (
+                  card
+                )}
               </motion.div>
             );
           })}
         </div>
+
+        {/* Separate service: AI vulnerability assessment */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.4, duration: 0.6, ease: easing }}
+          className="mt-6"
+        >
+          <Link
+            href="/services/cockatoo"
+            className="group relative flex flex-col md:flex-row md:items-center gap-6 md:gap-10 rounded-2xl border border-amber-300/20 bg-amber-300/[0.03] hover:border-amber-300/40 transition-colors p-7 lg:p-8 overflow-hidden"
+          >
+            <div
+              className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+              style={{ background: "linear-gradient(120deg, rgba(252,211,77,0.06) 0%, transparent 55%)" }}
+            />
+            <div className="relative flex items-center gap-4 md:w-[34%] flex-shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-amber-300/15 flex items-center justify-center flex-shrink-0">
+                <ShieldAlert className="text-amber-200" size={22} />
+              </div>
+              <div>
+                <p className="text-amber-200 font-semibold text-sm tracking-wide">
+                  Cockatoo <span className="text-amber-200/60 font-medium">코카투</span>
+                  <span className="ml-2 text-[10px] text-amber-200/60 border border-amber-300/25 px-2 py-0.5 rounded-full uppercase tracking-wider align-middle">
+                    Security
+                  </span>
+                </p>
+                <h3 className="text-white font-bold text-xl leading-snug">AI 취약점 진단</h3>
+              </div>
+            </div>
+            <p className="relative text-white/55 text-sm leading-relaxed flex-1">
+              이미 쓰고 있거나 곧 배포할 AI 서비스를 공격자의 시선으로 점검합니다. 프롬프트 인젝션, 민감정보 유출,
+              환각, 과도한 권한 같은 AI 고유의 위험을 찾아내고 고치는 방법까지 제시합니다.
+            </p>
+            <div className="relative flex items-center gap-3 flex-shrink-0">
+              <span className="text-xs text-white/40">별도 서비스 · 자세히 보기</span>
+              <div className="w-8 h-8 rounded-full bg-white/5 group-hover:bg-amber-300/20 flex items-center justify-center transition-colors">
+                <ArrowUpRight size={15} className="text-white/40 group-hover:text-amber-200 transition-colors" />
+              </div>
+            </div>
+          </Link>
+        </motion.div>
 
         {/* What is FDE */}
         <motion.div

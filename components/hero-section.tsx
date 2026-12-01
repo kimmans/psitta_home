@@ -7,10 +7,10 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const services = [
-  { label: "Livestock AI", value: "지능형 양계 농장 관리" },
-  { label: "Vision AI", value: "PsittaScan 병해충 진단" },
-  { label: "Data Engineering", value: "FDE 온톨로지 구축" },
-  { label: "EdTech", value: "AI 교육 · 품질 컨설팅" },
+  { label: "Quaker 퀘이커", value: "AI-Ready 데이터 정제" },
+  { label: "Conure 코뉴어", value: "정확도 높은 답변, RAG" },
+  { label: "Caique 카이큐", value: "자사 온프레미스 AX 서비스 개발" },
+  { label: "Cockatoo 코카투", value: "AI 취약점 진단" },
 ];
 
 export default function HeroSection() {
