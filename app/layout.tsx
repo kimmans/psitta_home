@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import ScrollToTopOnLoad from "@/components/scroll-to-top-on-load";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.psitta.co.kr"),
@@ -48,6 +49,7 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <body className="antialiased">
+        <ScrollToTopOnLoad />
         {children}
       </body>
     </html>
