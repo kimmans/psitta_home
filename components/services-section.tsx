@@ -278,7 +278,7 @@ export default function ServicesSection() {
           className="mt-6"
         >
           <Link
-            href="/services/kea"
+            href="/services/cockatoo"
             className="group relative flex flex-col md:flex-row md:items-center gap-6 md:gap-10 rounded-2xl border border-amber-300/20 bg-amber-300/[0.03] hover:border-amber-300/40 transition-colors p-7 lg:p-8 overflow-hidden"
           >
             <div
@@ -291,7 +291,7 @@ export default function ServicesSection() {
               </div>
               <div>
                 <p className="text-amber-200 font-semibold text-sm tracking-wide">
-                  Kea <span className="text-amber-200/60 font-medium">케아</span>
+                  Cockatoo <span className="text-amber-200/60 font-medium">코카투</span>
                   <span className="ml-2 text-[10px] text-amber-200/60 border border-amber-300/25 px-2 py-0.5 rounded-full uppercase tracking-wider align-middle">
                     Security
                   </span>

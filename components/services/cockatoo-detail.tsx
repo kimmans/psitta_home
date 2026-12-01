@@ -106,7 +106,7 @@ function AttackConsole() {
           <span className="w-2.5 h-2.5 rounded-full bg-amber-300/60" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#7FD67F]/60" />
         </div>
-        <span className="font-mono text-[11px] text-white/40">kea · red-team run</span>
+        <span className="font-mono text-[11px] text-white/40">cockatoo · red-team run</span>
         <motion.span
           className="flex items-center gap-1 text-[10px] text-amber-200 font-mono"
           animate={reduce ? {} : { opacity: [1, 0.35, 1] }}
@@ -252,7 +252,7 @@ function FindingCard() {
 /* Page                                                                */
 /* ------------------------------------------------------------------ */
 
-export default function KeaDetail() {
+export default function CockatooDetail() {
   return (
     <div
       className="break-keep"
@@ -274,7 +274,7 @@ export default function KeaDetail() {
                 Security · AI Red Teaming
               </motion.p>
               <motion.p custom={1} variants={fadeUp} className="text-white/60 text-lg font-semibold mb-3">
-                Kea <span className="text-amber-200/70">케아</span>
+                Cockatoo <span className="text-amber-200/70">코카투</span>
               </motion.p>
               <motion.h1 custom={2} variants={fadeUp} className="text-4xl lg:text-6xl font-bold text-white leading-[1.15] mb-6">
                 AI를 배포하기 전에,
@@ -282,7 +282,7 @@ export default function KeaDetail() {
                 <span className="text-amber-200">공격자처럼 먼저 두드립니다</span>
               </motion.h1>
               <motion.p custom={3} variants={fadeUp} className="text-white/55 text-base lg:text-lg leading-relaxed max-w-xl mb-8">
-                Kea는 AI 서비스의 취약점을 진단합니다. 챗봇, RAG, 에이전트를 실제 공격 시나리오로 점검하고,
+                Cockatoo는 AI 서비스의 취약점을 진단합니다. 챗봇, RAG, 에이전트를 실제 공격 시나리오로 점검하고,
                 무엇이 왜 위험한지와 어떻게 고치는지까지 보고서로 드립니다.
               </motion.p>
               <motion.div custom={4} variants={fadeUp} className="flex flex-wrap gap-2">
@@ -302,7 +302,7 @@ export default function KeaDetail() {
       {/* Why */}
       <section className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <SectionLabel>Why Kea</SectionLabel>
+          <SectionLabel>Why Cockatoo</SectionLabel>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
             <h2 className="text-3xl lg:text-5xl font-bold text-white leading-tight">
               AI 서비스는
