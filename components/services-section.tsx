@@ -18,7 +18,6 @@ const services = [
     icon: DatabaseZap,
     name: "Quaker",
     title: "AI-Ready 데이터 정제",
-    bird: "Quaker Parrot · 나뭇가지로 둥지를 직접 짓는 앵무새",
     description:
       "흩어진 사내·조직 데이터를 AI가 읽을 수 있는 구조로 다시 짓습니다. 중복은 걷어내고, 모자란 데이터는 합성해 채웁니다.",
     tag: "Data",
@@ -29,7 +28,6 @@ const services = [
     icon: MessageSquareQuote,
     name: "Conure",
     title: "정확도 높은 답변, RAG",
-    bird: "Conure · 무리와 끊임없이 소통하는 앵무새",
     description:
       "조직의 문서와 데이터에서 근거를 찾아 답합니다. 답변마다 출처를 함께 보여 주기 때문에 왜 그렇게 답했는지 확인할 수 있습니다.",
     tag: "RAG",
@@ -40,7 +38,6 @@ const services = [
     icon: BrainCircuit,
     name: "Caique",
     title: "AI 모델 개발",
-    bird: "Caique · 작지만 민첩하고 힘이 넘치는 앵무새",
     description:
       "상용·폐쇄형 모델을 고객 환경에 탑재하고, 조직 데이터로 파인튜닝해 우리 일에 맞는 모델을 만듭니다. 데이터는 밖으로 나가지 않습니다.",
     tag: "Model",
@@ -223,7 +220,6 @@ export default function ServicesSection() {
                         <h3 className="text-white font-bold text-xl leading-snug">
                           {service.title}
                         </h3>
-                        <p className="text-white/35 text-xs">{service.bird}</p>
                       </div>
                       <p className="text-white/55 text-sm leading-relaxed">
                         {service.description}
