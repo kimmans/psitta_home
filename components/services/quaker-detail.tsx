@@ -592,7 +592,10 @@ function ReviewLoop() {
 
 export default function QuakerDetail() {
   return (
-    <div style={{ background: "linear-gradient(180deg, #0D1B2A 0%, #0f2318 45%, #0D1B2A 100%)" }}>
+    <div
+      className="break-keep"
+      style={{ background: "linear-gradient(180deg, #0D1B2A 0%, #0f2318 45%, #0D1B2A 100%)" }}
+    >
       {/* Hero */}
       <section className="pt-32 lg:pt-40 pb-20 lg:pb-28 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -644,8 +647,10 @@ export default function QuakerDetail() {
               <br />
               <span className="text-[#7FD67F]">대부분 데이터에 있습니다</span>
             </h2>
-            <p className="text-white/50 max-w-sm lg:text-right text-base leading-relaxed">
-              좋은 모델도 정리되지 않은 데이터 위에서는 제대로 답하지 못합니다.
+            <p className="text-white/50 lg:text-right text-base leading-relaxed break-keep">
+              좋은 모델도 정리되지 않은 데이터 위에서는
+              <br />
+              제대로 답하지 못합니다.
             </p>
           </div>
 
