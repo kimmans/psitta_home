@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Camera, Workflow, School, ArrowRight, ArrowUpRight } from "lucide-react";
+import { Camera, Workflow, School, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -327,16 +327,6 @@ export default function HistorySection() {
             >
               문의하기
               <ArrowRight size={15} />
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              className="border-white/25 text-white bg-transparent hover:bg-white/10 font-medium text-sm px-6 h-11"
-            >
-              <a href="https://psitta.app" target="_blank" rel="noopener noreferrer">
-                psitta.app 둘러보기
-                <ArrowUpRight size={15} />
-              </a>
             </Button>
           </div>
         </motion.div>
