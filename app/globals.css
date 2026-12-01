@@ -187,7 +187,7 @@
 .psitta-hero-art-label { position: absolute; z-index: 2; top: 7%; right: 0; display: flex; gap: 8px; align-items: center; font-size: 8px; letter-spacing: .13em; color: #b1c8ba; }
 .psitta-hero-coordinate { position: absolute; bottom: 4%; right: 2%; font-family: monospace; font-size: 9px; letter-spacing: .12em; color: #a9bab380; }
 .psitta-hero-bottom { position: relative; z-index: 2; margin-top: 32px; }
-.psitta-hero-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #ffffff24; }
+.psitta-hero-services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #ffffff24; }
 .psitta-hero-service { display: flex; position: relative; flex-direction: column; gap: 7px; padding: 24px 20px 24px 0; transition: color .2s; }
 .psitta-hero-service:hover { color: #a8e6a8; }
 .psitta-hero-service-number { font-family: monospace; color: #a8e6a8; font-size: 10px; margin-bottom: 5px; }
