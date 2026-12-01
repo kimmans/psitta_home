@@ -254,7 +254,7 @@ function HeroFlow() {
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.8, duration: 0.7, ease }}
-        className="absolute right-0 top-1/2 -translate-y-1/2 w-[30%] rounded-2xl border border-[#7FD67F]/30 bg-[#7FD67F]/[0.07] p-3 shadow-[0_0_60px_rgba(127,214,127,0.15)]"
+        className="absolute right-0 top-1/2 -translate-y-1/2 w-[38%] sm:w-[30%] rounded-2xl border border-[#7FD67F]/30 bg-[#7FD67F]/[0.07] p-3 shadow-[0_0_60px_rgba(127,214,127,0.15)]"
       >
         <div className="flex items-center gap-1.5 mb-2.5">
           <Database size={14} className="text-[#7FD67F]" />

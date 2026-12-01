@@ -51,18 +51,18 @@ export default function AboutSection() {
           </span>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           {/* Left: Large Typography */}
           <motion.div
             variants={fadeLeft}
             initial="hidden"
             animate={inView ? "visible" : "hidden"}
-            className="relative"
+            className="relative min-w-0"
           >
             <div className="relative">
               {/* Large background word */}
               <div
-                className="text-[6rem] sm:text-[8rem] lg:text-[10rem] font-extrabold leading-none tracking-tighter select-none"
+                className="text-[3.25rem] sm:text-[8rem] lg:text-[10rem] font-extrabold leading-none tracking-tighter select-none"
                 style={{ color: "transparent", WebkitTextStroke: "1px rgba(13,27,42,0.08)" }}
                 aria-hidden
               >
@@ -78,7 +78,7 @@ export default function AboutSection() {
                     variants={letterVariants}
                     initial="hidden"
                     animate={inView ? "visible" : "hidden"}
-                    className="text-[6rem] sm:text-[8rem] lg:text-[10rem] font-extrabold leading-none tracking-tighter"
+                    className="text-[3.25rem] sm:text-[8rem] lg:text-[10rem] font-extrabold leading-none tracking-tighter"
                     style={{
                       color: i < 6 ? "#0D1B2A" : "#7FD67F",
                     }}
@@ -127,7 +127,7 @@ export default function AboutSection() {
             variants={fadeRight}
             initial="hidden"
             animate={inView ? "visible" : "hidden"}
-            className="space-y-8"
+            className="space-y-8 min-w-0"
           >
             <div>
               <h2 className="text-3xl lg:text-4xl font-bold text-[#0D1B2A] leading-tight mb-2">
