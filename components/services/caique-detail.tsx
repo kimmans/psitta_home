@@ -202,7 +202,7 @@ function HeroModel() {
               </div>
               <div className="min-w-0">
                 <p className="text-white text-sm font-semibold">{b.t}</p>
-                <p className="text-white/40 text-[11px] truncate">{b.s}</p>
+                <p className="text-white/40 text-[11px] leading-snug">{b.s}</p>
               </div>
             </motion.div>
           );
@@ -250,7 +250,7 @@ function HeroModel() {
                   className="rounded-xl bg-[#0D1B2A]/70 border border-white/10 px-3 py-2.5 flex items-center gap-2"
                 >
                   <Icon size={14} className="text-[#7FD67F] flex-shrink-0" />
-                  <span className="text-white/85 text-[11px] font-medium truncate">{x.t}</span>
+                  <span className="text-white/85 text-[11px] font-medium leading-snug">{x.t}</span>
                 </motion.div>
               );
             })}
@@ -771,10 +771,10 @@ export default function CaiqueDetail() {
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "-40px" }}
-                className={`rounded-2xl border p-6 flex flex-col ${
+                className={`rounded-2xl border p-6 flex flex-col lg:min-h-[var(--stage-h)] ${
                   s.ours ? "border-[#7FD67F]/30 bg-[#7FD67F]/[0.05]" : "border-white/10 bg-white/[0.03]"
                 }`}
-                style={{ minHeight: `${200 + i * 36}px` }}
+                style={{ "--stage-h": `${200 + i * 36}px` } as React.CSSProperties}
               >
                 <div className="flex items-center justify-between mb-4">
                   <span className="font-mono text-[11px] text-white/35">{s.no}</span>

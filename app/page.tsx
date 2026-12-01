@@ -5,10 +5,12 @@ import ServicesSection from "@/components/services-section";
 import HistorySection from "@/components/history-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
+import StructuredData from "@/components/structured-data";
 
 export default function Home() {
   return (
     <>
+      <StructuredData />
       <Header />
       <main>
         <HeroSection />

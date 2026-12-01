@@ -193,7 +193,7 @@ function Cite({ n }: { n: number }) {
 
 function DocStack({ count, hits, label }: { count: number; hits: number[]; label: string }) {
   return (
-    <div className="flex items-center justify-center gap-4 sm:gap-6 min-h-[220px]">
+    <div className="flex items-center justify-center gap-3 sm:gap-6 min-h-[220px]">
       <div className="flex flex-col gap-2">
         {Array.from({ length: count }).map((_, i) => {
           const hit = hits.includes(i);
@@ -204,7 +204,7 @@ function DocStack({ count, hits, label }: { count: number; hits: number[]; label
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.15 + i * 0.08, duration: 0.45, ease }}
-              className={`flex items-center gap-2 rounded-lg border px-3 py-2 w-40 sm:w-56 ${
+              className={`flex items-center gap-2 rounded-lg border px-3 py-2 w-28 sm:w-56 ${
                 hit ? "border-[#7FD67F]/45 bg-[#7FD67F]/[0.10]" : "border-white/10 bg-white/[0.03]"
               }`}
             >
@@ -215,7 +215,7 @@ function DocStack({ count, hits, label }: { count: number; hits: number[]; label
         })}
       </div>
       <ArrowRight size={20} className="text-[#7FD67F]/60 flex-shrink-0" />
-      <div className="rounded-2xl border border-[#7FD67F]/30 bg-[#7FD67F]/[0.06] px-4 py-4 text-center w-24 sm:w-28">
+      <div className="rounded-2xl border border-[#7FD67F]/30 bg-[#7FD67F]/[0.06] px-3 sm:px-4 py-4 text-center w-20 sm:w-28">
         <Brain size={22} className="text-[#7FD67F] mx-auto mb-2" />
         <span className="text-xs text-white/70 leading-snug block">{label}</span>
       </div>
