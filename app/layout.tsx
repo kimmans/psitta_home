@@ -37,6 +37,7 @@ export const metadata: Metadata = {
     images: ["/og.png"],
   },
   verification: {
+    google: "k-0CyeeWYLUkkGtuF-Im14zBkaM-fZZOZxG4Nz160fQ",
     other: {
       "naver-site-verification": "0b5e80d98773987873530f03b9fc46dd28adb8a4",
     },
