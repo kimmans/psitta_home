@@ -16,7 +16,7 @@ import { Card, CardContent } from "@/components/ui/card";
 const services = [
   {
     icon: DatabaseZap,
-    name: "Psitta Quaker",
+    name: "Quaker",
     title: "AI-Ready 데이터 정제",
     bird: "Quaker Parrot · 나뭇가지로 둥지를 직접 짓는 앵무새",
     description:
@@ -27,7 +27,7 @@ const services = [
   },
   {
     icon: MessageSquareQuote,
-    name: "Psitta Conure",
+    name: "Conure",
     title: "정확도 높은 답변, RAG",
     bird: "Conure · 무리와 끊임없이 소통하는 앵무새",
     description:
@@ -38,7 +38,7 @@ const services = [
   },
   {
     icon: BrainCircuit,
-    name: "Psitta Caique",
+    name: "Caique",
     title: "AI 모델 개발",
     bird: "Caique · 작지만 민첩하고 힘이 넘치는 앵무새",
     description:
