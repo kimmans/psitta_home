@@ -659,14 +659,14 @@ export default function ConureDetail() {
               </span>
             </Link>
             <Link
-              href="/#services"
+              href="/services/caique"
               className="group rounded-2xl border border-white/10 bg-white/[0.03] p-8 hover:border-[#7FD67F]/30 transition-colors"
             >
               <p className="text-white/40 text-xs font-semibold tracking-[0.18em] uppercase mb-3">Next · Service 03</p>
               <p className="text-white text-2xl font-bold mb-2">
                 Caique <span className="text-[#7FD67F]/70 text-lg">카이큐</span>
               </p>
-              <p className="text-white/50 text-sm mb-6">우리 데이터로 파인튜닝한 폐쇄형 모델</p>
+              <p className="text-white/50 text-sm mb-6">회사 안에서 돌아가는 온프레미스 AX 서비스</p>
               <span className="inline-flex items-center gap-2 text-[#7FD67F] text-sm font-semibold">
                 서비스 보기 <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
               </span>

@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   },
   title: "프시타(Psitta)",
   description:
-    "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 폐쇄형 모델 탑재·파인튜닝 Caique. 프시타(Psittacus Intelligence).",
+    "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
   keywords: ["데이터 AX", "AX", "설명 가능한 AI", "XAI", "데이터 정제", "합성 데이터", "RAG", "폐쇄형 LLM", "온프레미스 AI", "파인튜닝", "FDE", "Quaker", "Conure", "Caique"],
   openGraph: {
     title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 폐쇄형 모델 탑재·파인튜닝 Caique. 프시타(Psittacus Intelligence).",
+      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
     type: "website",
     locale: "ko_KR",
     url: "https://www.psitta.co.kr",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 폐쇄형 모델 탑재·파인튜닝 Caique. 프시타(Psittacus Intelligence).",
+      "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 자사 온프레미스 AX 서비스 개발 Caique. 프시타(Psittacus Intelligence).",
     images: ["/og.png"],
   },
   icons: {

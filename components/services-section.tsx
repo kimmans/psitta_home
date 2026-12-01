@@ -43,12 +43,13 @@ const services = [
     icon: BrainCircuit,
     name: "Caique",
     nameKo: "카이큐",
-    title: "AI 모델 개발",
+    title: "자사 온프레미스 AX 서비스 개발",
     description:
-      "상용·폐쇄형 모델을 고객 환경에 탑재하고, 조직 데이터로 파인튜닝해 우리 일에 맞는 모델을 만듭니다. 데이터는 밖으로 나가지 않습니다.",
-    tag: "Model",
-    highlights: ["폐쇄형 모델 탑재", "도메인 파인튜닝", "온프레미스 운영"],
+      "조직 내부 서버에 AI 모델을 탑재하고, 그 위에서 실제 업무에 쓰는 AX 서비스를 만들어 운영합니다. 데이터는 회사 밖으로 나가지 않습니다.",
+    tag: "On-prem AX",
+    highlights: ["온프레미스 모델 탑재", "업무 맞춤 AX 서비스", "도메인 파인튜닝", "운영 · 모니터링"],
     footer: "Service 03",
+    href: "/services/caique",
   },
 ];
 

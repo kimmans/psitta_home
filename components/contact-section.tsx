@@ -45,7 +45,7 @@ export default function ContactSection() {
             </h2>
             <p className="text-white/55 text-base lg:text-lg leading-relaxed mb-12">
               데이터 정제(Quaker 퀘이커), 정확도 높은 RAG(Conure 코뉴어),
-              폐쇄형 모델 탑재·파인튜닝(Caique 카이큐)까지
+              자사 온프레미스 AX 서비스 개발(Caique 카이큐)까지
               어떤 주제든 편하게 문의해 주세요.
             </p>
 
