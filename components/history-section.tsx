@@ -15,7 +15,7 @@ const timeline = [
       "농식품부 스마트농업 AI 경진대회 온라인 해커톤 **1위** (팀장)",
       "GIST 토마토 AI 원격재배 경진대회 **우수상** (GBST상)",
     ],
-    note: "작물 생육 데이터와 영상 기반 AI의 결합 가능성을 처음 확인한 해",
+    note: "현장 데이터와 영상 기반 AI의 결합 가능성을 처음 확인한 해",
   },
   {
     year: "2024",
@@ -44,10 +44,10 @@ const timeline = [
       "**4월 30일** — 프시타(Psittacus Intelligence) 개업",
       "PSITTA/프시타 상표출원 (9·41·42류)",
       "**PsittaScan v0.7** 공개 — GroundingDINO + SAM2 + Depth Anything V2 + Claude API 기반 과실 탐지·숙성도·병해 진단 통합 파이프라인",
-      "**5월 30일** — **psitta.app** 출시, 학교·교육기관용 웹 기반 농업 AI 실습 도구",
-      "**국가 AI 프로젝트 선정** (농림수산식품교육문화정보원) — 농업 분야 sLLM 개발 과제, **B200 GPU 2대** 지원",
-      "농업 특화 sLLM 개발 착수 — 대규모 추론·합성데이터 생성 파이프라인 구축",
-      "농업 커뮤니티 데이터 플랫폼(FarmTok) 운영",
+      "**5월 30일** — **psitta.app** 출시, 학교·교육기관용 웹 기반 AI 실습 도구",
+      "**국가 AI 프로젝트 선정** (농림수산식품교육문화정보원) — 도메인 특화 sLLM 개발 과제, **B200 GPU 2대** 지원",
+      "도메인 특화 sLLM 개발 착수 — 대규모 추론·합성데이터 생성 파이프라인 구축",
+      "커뮤니티 데이터 플랫폼(FarmTok) 운영",
     ],
   },
 ];
@@ -86,14 +86,14 @@ const capabilities = [
     tag: "Symbolic",
     title: "설명 가능한 AI",
     description:
-      "벡터 유사도 검색에 그치지 않고, 병해–약제–시기 관계를 온톨로지로 구조화해 처방의 근거를 제시합니다.",
+      "벡터 유사도 검색에 그치지 않고, 데이터 사이의 관계를 온톨로지로 구조화해 답변의 근거를 제시합니다.",
   },
   {
     icon: School,
     tag: "Edu",
     title: "158개 시군 교육 네트워크",
     description:
-      "농업교육 현장에서 축적한 데이터와 네트워크가 AI 모델의 학습·검증 기반이 됩니다.",
+      "교육 현장에서 축적한 데이터와 네트워크가 AI 모델의 학습·검증 기반이 됩니다.",
   },
 ];
 
@@ -318,7 +318,7 @@ export default function HistorySection() {
           style={{ background: "rgba(255,255,255,0.03)" }}
         >
           <p className="text-white text-lg lg:text-xl font-semibold text-center sm:text-left">
-            농업 현장의 문제를 AI로 풀고 싶으신가요?
+            조직의 데이터 문제를 AI로 풀고 싶으신가요?
           </p>
           <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
             <Button

@@ -6,14 +6,14 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+  title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
   description:
-    "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅. 프시타(Psittacus Intelligence).",
-  keywords: ["농업AI", "축산AI", "양계 농장 관리 시스템", "스마트팜", "시설작물 병해충 진단", "PsittaScan", "FDE", "농업 온톨로지", "AI 리터러시 교육", "AI 모델 품질 컨설팅", "psitta.app"],
+    "Activate your data. 데이터 정제 Psitta Quaker, 정확도 높은 RAG Psitta Conure, 폐쇄형 모델 탑재·파인튜닝 Psitta Caique. 프시타(Psittacus Intelligence).",
+  keywords: ["데이터 AX", "AX", "설명 가능한 AI", "XAI", "데이터 정제", "합성 데이터", "RAG", "폐쇄형 LLM", "온프레미스 AI", "파인튜닝", "FDE", "Psitta Quaker", "Psitta Conure", "Psitta Caique"],
   openGraph: {
-    title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+    title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅. 프시타(Psittacus Intelligence).",
+      "Activate your data. 데이터 정제 Psitta Quaker, 정확도 높은 RAG Psitta Conure, 폐쇄형 모델 탑재·파인튜닝 Psitta Caique. 프시타(Psittacus Intelligence).",
     type: "website",
     locale: "ko_KR",
     url: "https://www.psitta.co.kr",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "프시타(Psitta) — 농축산 AI 솔루션 & AI 리터러시 교육",
+    title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
     description:
-      "지능형 양계 농장 관리 시스템, 시설작물 병해충 진단 PsittaScan, FDE 맞춤형 온톨로지 구축, AI 리터러시 교육·모델 품질 컨설팅.",
+      "Activate your data. 데이터 정제 Psitta Quaker, 정확도 높은 RAG Psitta Conure, 폐쇄형 모델 탑재·파인튜닝 Psitta Caique. 프시타(Psittacus Intelligence).",
     images: ["/og.png"],
   },
   icons: {

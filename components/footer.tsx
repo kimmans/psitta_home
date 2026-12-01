@@ -16,10 +16,9 @@ const navSections = [
   {
     title: "서비스",
     links: [
-      { label: "지능형 양계 농장 관리 시스템", href: "#services" },
-      { label: "시설작물 병해충 진단 PsittaScan", href: "#services" },
-      { label: "FDE 맞춤형 온톨로지 구축", href: "#services" },
-      { label: "AI 리터러시 교육 · 품질 컨설팅", href: "#services" },
+      { label: "Psitta Quaker · 데이터 정제", href: "#services" },
+      { label: "Psitta Conure · RAG", href: "#services" },
+      { label: "Psitta Caique · AI 모델 개발", href: "#services" },
     ],
   },
 ];

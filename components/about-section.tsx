@@ -107,7 +107,7 @@ export default function AboutSection() {
                 <span className="text-[#0D1B2A] font-bold text-lg mt-0.5">Intelligence</span>
                 <div>
                   <p className="text-[#0D1B2A] font-semibold text-sm">Artificial Intelligence</p>
-                  <p className="text-[#1C1C1E]/60 text-sm">Education & Sustainability</p>
+                  <p className="text-[#1C1C1E]/60 text-sm">Explainable AI</p>
                 </div>
               </div>
             </motion.div>
@@ -136,7 +136,7 @@ export default function AboutSection() {
                 <span className="text-[#7FD67F]">인텔리전스</span>
               </h2>
               <p className="text-[#1C1C1E]/50 text-sm font-medium tracking-wide">
-                Psittacus Intelligence
+                Psittacus Intelligence · 설명 가능한 AI를 만드는 데이터 AX 기업
               </p>
             </div>
 
@@ -151,9 +151,10 @@ export default function AboutSection() {
               </p>
               <p className="mt-4 text-[#1C1C1E]/80 text-base lg:text-lg leading-relaxed">
                 확률적 앵무새는 거대언어모델(LLM)을 달리 부르는 이름입니다.
-                프시타는 스마트팜 데이터를 기반으로 {" "}
-                <span className="font-semibold text-[#0D1B2A]">농업 LLM 모델을 개발</span>
-                하고 직접체험을 통해 <span className="font-semibold text-[#7FD67F]">지식을 미래로 전달</span>합니다.
+                프시타는 그럴듯하게 따라 말하는 AI가 아니라,{" "}
+                <span className="font-semibold text-[#0D1B2A]">왜 그렇게 답했는지 설명할 수 있는 AI</span>
+                를 만듭니다. 조직의 데이터를 정제하고 근거와 함께 답하게 해{" "}
+                <span className="font-semibold text-[#7FD67F]">데이터를 판단으로</span> 바꿉니다.
               </p>
             </blockquote>
 
@@ -183,7 +184,7 @@ export default function AboutSection() {
                 주요 대상
               </p>
               <div className="flex flex-wrap gap-2">
-                {["농업 관계자", "교육기관", "정부/지자체", "연구기관"].map((tag) => (
+                {["기업", "공공기관", "교육기관", "연구기관"].map((tag) => (
                   <span
                     key={tag}
                     className="px-3 py-1 rounded-full text-sm bg-[#0D1B2A]/5 text-[#0D1B2A] font-medium"

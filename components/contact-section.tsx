@@ -41,11 +41,11 @@ export default function ContactSection() {
             <h2 className="text-3xl lg:text-5xl font-bold text-white leading-tight mb-4">
               함께 만들어 갈
               <br />
-              <span className="text-[#7FD67F]">농업의 미래</span>
+              <span className="text-[#7FD67F]">데이터 AX</span>
             </h2>
             <p className="text-white/55 text-base lg:text-lg leading-relaxed mb-12">
-              양계·시설원예 농장 관리 AI, 병해충 진단, FDE 온톨로지 구축,
-              AI 리터러시 교육과 모델 품질 컨설팅까지
+              데이터 정제(Quaker), 정확도 높은 RAG(Conure),
+              폐쇄형 모델 탑재·파인튜닝(Caique)까지
               어떤 주제든 편하게 문의해 주세요.
             </p>
 
@@ -95,7 +95,7 @@ export default function ContactSection() {
             {/* Decorative */}
             <div className="mt-16 p-6 rounded-2xl border border-white/8 bg-white/3">
               <p className="text-white/30 text-sm leading-relaxed italic">
-                &ldquo;농업 현장의 문제를 함께 해결할<br />
+                &ldquo;조직의 데이터를 함께 깨울<br />
                 파트너를 언제나 환영합니다.&rdquo;
               </p>
               <p className="text-[#7FD67F]/60 text-xs mt-3 font-medium">— Psitta Team</p>

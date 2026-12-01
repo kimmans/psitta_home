@@ -3,10 +3,9 @@
 import { useRef } from "react";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import {
-  ScanEye,
-  Warehouse,
-  Network,
-  GraduationCap,
+  DatabaseZap,
+  MessageSquareQuote,
+  BrainCircuit,
   ArrowUpRight,
   MapPin,
   Layers,
@@ -16,40 +15,37 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const services = [
   {
-    icon: Warehouse,
-    title: "지능형 양계 농장 관리 시스템",
+    icon: DatabaseZap,
+    name: "Psitta Quaker",
+    title: "AI-Ready 데이터 정제",
+    bird: "Quaker Parrot · 나뭇가지로 둥지를 직접 짓는 앵무새",
     description:
-      "현장에서 모국어 음성으로 말하면 생산·폐사·출하가 기록되고, 입고부터 출하까지 하나의 로트(LOT)로 이어집니다.",
-    tag: "Livestock AI",
-    highlights: ["STT 음성 입력", "LOT 이력 자동 연결", "HACCP·이력제 서식 자동화"],
-    footer: "사업영역 01",
+      "흩어진 사내·조직 데이터를 AI가 읽을 수 있는 구조로 다시 짓습니다. 중복은 걷어내고, 모자란 데이터는 합성해 채웁니다.",
+    tag: "Data",
+    highlights: ["AI 리더블 변환", "중복 데이터 제거", "부족한 데이터 합성", "데이터 클리닝"],
+    footer: "Service 01",
   },
   {
-    icon: ScanEye,
-    title: "시설작물 병해충 진단 PsittaScan",
+    icon: MessageSquareQuote,
+    name: "Psitta Conure",
+    title: "정확도 높은 답변, RAG",
+    bird: "Conure · 무리와 끊임없이 소통하는 앵무새",
     description:
-      "사진 한 장으로 잎과 열매를 동시에 판독해 병해충을 진단하고, 농진청 공식 매뉴얼에 따른 방제 처방까지 안내합니다.",
-    tag: "Vision AI",
-    highlights: ["병해충 이미지 진단", "숙성도·출하등급 판정", "농사로 농약정보 연동"],
-    footer: "사업영역 02",
+      "조직의 문서와 데이터에서 근거를 찾아 답합니다. 답변마다 출처를 함께 보여 주기 때문에 왜 그렇게 답했는지 확인할 수 있습니다.",
+    tag: "RAG",
+    highlights: ["사내 지식 검색", "출처 기반 답변", "답변 정확도 평가"],
+    footer: "Service 02",
   },
   {
-    icon: Network,
-    title: "FDE 맞춤형 온톨로지 구축",
+    icon: BrainCircuit,
+    name: "Psitta Caique",
+    title: "AI 모델 개발",
+    bird: "Caique · 작지만 민첩하고 힘이 넘치는 앵무새",
     description:
-      "전문 FDE가 현장에 들어가 고객의 데이터와 암묵지를 AI가 읽을 수 있는 구조로 재설계합니다.",
-    tag: "Data Engineering",
-    highlights: ["고객 데이터 정제·통합", "도메인 온톨로지 설계", "설명 가능한 의사결정"],
-    footer: "사업영역 03",
-  },
-  {
-    icon: GraduationCap,
-    title: "AI 리터러시 교육 · 품질 컨설팅",
-    description:
-      "현장 종사자가 직접 다뤄보는 실습형 AI 교육과, 구축된 AI 모델의 품질을 점검하는 컨설팅을 제공합니다.",
-    tag: "EdTech",
-    highlights: ["실습형 AI 교육", "psitta.app 웹 실습 도구", "AI 모델 품질 컨설팅"],
-    footer: "psitta.app",
+      "상용·폐쇄형 모델을 고객 환경에 탑재하고, 조직 데이터로 파인튜닝해 우리 일에 맞는 모델을 만듭니다. 데이터는 밖으로 나가지 않습니다.",
+    tag: "Model",
+    highlights: ["폐쇄형 모델 탑재", "도메인 파인튜닝", "온프레미스 운영"],
+    footer: "Service 03",
   },
 ];
 
@@ -165,9 +161,9 @@ export default function ServicesSection() {
             transition={{ delay: 0.1, duration: 0.6 }}
           >
             <h2 className="text-3xl lg:text-5xl font-bold text-white leading-tight">
-              도메인 데이터 기반
+              데이터에서 답변까지,
               <br />
-              <span className="text-[#7FD67F]">AI 서비스 구축</span>
+              <span className="text-[#7FD67F]">설명 가능한 AI</span>
             </h2>
           </motion.div>
           <motion.p
@@ -176,19 +172,19 @@ export default function ServicesSection() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-white/50 max-w-sm lg:text-right text-base leading-relaxed"
           >
-            고객 현장에 전문 FDE가 직접 들어가
+            전문 FDE가 고객 현장에 직접 들어가
             <br />
-            당신의 데이터에 맞는 맞춤형 AI를 설계합니다.
+            데이터 정제부터 모델 개발까지 함께 만듭니다.
           </motion.p>
         </div>
 
         {/* Cards grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, i) => {
             const Icon = service.icon;
             return (
               <motion.div
-                key={service.title}
+                key={service.name}
                 custom={i}
                 variants={cardVariants}
                 initial="hidden"
@@ -220,9 +216,15 @@ export default function ServicesSection() {
 
                     {/* Title + Description */}
                     <div className="flex-1 space-y-3">
-                      <h3 className="text-white font-bold text-xl leading-snug">
-                        {service.title}
-                      </h3>
+                      <div className="space-y-1">
+                        <p className="text-[#7FD67F] font-semibold text-sm tracking-wide">
+                          {service.name}
+                        </p>
+                        <h3 className="text-white font-bold text-xl leading-snug">
+                          {service.title}
+                        </h3>
+                        <p className="text-white/35 text-xs">{service.bird}</p>
+                      </div>
                       <p className="text-white/55 text-sm leading-relaxed">
                         {service.description}
                       </p>

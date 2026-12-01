@@ -7,10 +7,9 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const services = [
-  { label: "Livestock AI", value: "지능형 양계 농장 관리" },
-  { label: "Vision AI", value: "PsittaScan 병해충 진단" },
-  { label: "Data Engineering", value: "FDE 온톨로지 구축" },
-  { label: "EdTech", value: "AI 교육 · 품질 컨설팅" },
+  { label: "Psitta Quaker", value: "AI-Ready 데이터 정제" },
+  { label: "Psitta Conure", value: "정확도 높은 답변, RAG" },
+  { label: "Psitta Caique", value: "AI 모델 개발" },
 ];
 
 export default function HeroSection() {
