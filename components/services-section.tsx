@@ -10,6 +10,7 @@ import {
   MapPin,
   Layers,
   Code2,
+  ShieldAlert,
 } from "lucide-react";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
@@ -268,6 +269,48 @@ export default function ServicesSection() {
             );
           })}
         </div>
+
+        {/* Separate service: AI vulnerability assessment */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ delay: 0.4, duration: 0.6, ease: easing }}
+          className="mt-6"
+        >
+          <Link
+            href="/services/kea"
+            className="group relative flex flex-col md:flex-row md:items-center gap-6 md:gap-10 rounded-2xl border border-amber-300/20 bg-amber-300/[0.03] hover:border-amber-300/40 transition-colors p-7 lg:p-8 overflow-hidden"
+          >
+            <div
+              className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
+              style={{ background: "linear-gradient(120deg, rgba(252,211,77,0.06) 0%, transparent 55%)" }}
+            />
+            <div className="relative flex items-center gap-4 md:w-[34%] flex-shrink-0">
+              <div className="w-12 h-12 rounded-xl bg-amber-300/15 flex items-center justify-center flex-shrink-0">
+                <ShieldAlert className="text-amber-200" size={22} />
+              </div>
+              <div>
+                <p className="text-amber-200 font-semibold text-sm tracking-wide">
+                  Kea <span className="text-amber-200/60 font-medium">케아</span>
+                  <span className="ml-2 text-[10px] text-amber-200/60 border border-amber-300/25 px-2 py-0.5 rounded-full uppercase tracking-wider align-middle">
+                    Security
+                  </span>
+                </p>
+                <h3 className="text-white font-bold text-xl leading-snug">AI 취약점 진단</h3>
+              </div>
+            </div>
+            <p className="relative text-white/55 text-sm leading-relaxed flex-1">
+              이미 쓰고 있거나 곧 배포할 AI 서비스를 공격자의 시선으로 점검합니다. 프롬프트 인젝션, 민감정보 유출,
+              환각, 과도한 권한 같은 AI 고유의 위험을 찾아내고 고치는 방법까지 제시합니다.
+            </p>
+            <div className="relative flex items-center gap-3 flex-shrink-0">
+              <span className="text-xs text-white/40">별도 서비스 · 자세히 보기</span>
+              <div className="w-8 h-8 rounded-full bg-white/5 group-hover:bg-amber-300/20 flex items-center justify-center transition-colors">
+                <ArrowUpRight size={15} className="text-white/40 group-hover:text-amber-200 transition-colors" />
+              </div>
+            </div>
+          </Link>
+        </motion.div>
 
         {/* What is FDE */}
         <motion.div

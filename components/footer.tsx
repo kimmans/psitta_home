@@ -20,6 +20,7 @@ const navSections = [
       { label: "Quaker 퀘이커 · 데이터 정제", href: "/services/quaker" },
       { label: "Conure 코뉴어 · RAG", href: "/services/conure" },
       { label: "Caique 카이큐 · 온프레미스 AX 서비스", href: "/services/caique" },
+      { label: "Kea 케아 · AI 취약점 진단", href: "/services/kea" },
     ],
   },
 ];
