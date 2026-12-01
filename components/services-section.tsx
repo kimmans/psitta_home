@@ -11,6 +11,7 @@ import {
   Layers,
   Code2,
 } from "lucide-react";
+import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 
 const services = [
@@ -24,6 +25,7 @@ const services = [
     tag: "Data",
     highlights: ["AI 리더블 변환", "중복 데이터 제거", "부족한 데이터 합성", "데이터 클리닝"],
     footer: "Service 01",
+    href: "/services/quaker",
   },
   {
     icon: MessageSquareQuote,
@@ -182,18 +184,9 @@ export default function ServicesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, i) => {
             const Icon = service.icon;
-            return (
-              <motion.div
-                key={service.name}
-                custom={i}
-                variants={cardVariants}
-                initial="hidden"
-                animate={inView ? "visible" : "hidden"}
-                whileHover={{ y: -4 }}
-                transition={{ type: "spring", stiffness: 300, damping: 20 }}
-              >
+            const card = (
                 <Card
-                  className="h-full border-0 rounded-2xl overflow-hidden group cursor-default"
+                  className={`h-full border-0 rounded-2xl overflow-hidden group ${service.href ? "cursor-pointer" : "cursor-default"}`}
                   style={{ background: "rgba(255,255,255,0.04)", backdropFilter: "blur(8px)" }}
                 >
                   <div
@@ -244,13 +237,31 @@ export default function ServicesSection() {
 
                     {/* Footer link */}
                     <div className="pt-2 border-t border-white/8 flex items-center justify-between">
-                      <span className="text-xs text-white/30">{service.footer}</span>
+                      <span className="text-xs text-white/30">{service.href ? "자세히 보기" : service.footer}</span>
                       <div className="w-7 h-7 rounded-full bg-white/5 group-hover:bg-[#7FD67F]/20 flex items-center justify-center transition-colors">
                         <ArrowUpRight size={14} className="text-white/30 group-hover:text-[#7FD67F] transition-colors" />
                       </div>
                     </div>
                   </CardContent>
                 </Card>
+            );
+            return (
+              <motion.div
+                key={service.name}
+                custom={i}
+                variants={cardVariants}
+                initial="hidden"
+                animate={inView ? "visible" : "hidden"}
+                whileHover={{ y: -4 }}
+                transition={{ type: "spring", stiffness: 300, damping: 20 }}
+              >
+                {service.href ? (
+                  <Link href={service.href} className="block h-full" aria-label={`${service.name} 서비스 자세히 보기`}>
+                    {card}
+                  </Link>
+                ) : (
+                  card
+                )}
               </motion.div>
             );
           })}

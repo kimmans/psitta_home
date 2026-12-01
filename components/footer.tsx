@@ -2,6 +2,7 @@
 
 import { Separator } from "@/components/ui/separator";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 const navSections = [
   {
@@ -16,7 +17,7 @@ const navSections = [
   {
     title: "서비스",
     links: [
-      { label: "Quaker 퀘이커 · 데이터 정제", href: "#services" },
+      { label: "Quaker 퀘이커 · 데이터 정제", href: "/services/quaker" },
       { label: "Conure 코뉴어 · RAG", href: "#services" },
       { label: "Caique 카이큐 · AI 모델 개발", href: "#services" },
     ],
@@ -24,9 +25,15 @@ const navSections = [
 ];
 
 export default function Footer() {
+  const router = useRouter();
   const handleNavClick = (href: string) => {
+    if (href.startsWith("/")) {
+      router.push(href);
+      return;
+    }
     const el = document.querySelector(href);
     if (el) el.scrollIntoView({ behavior: "smooth" });
+    else router.push(`/${href}`);
   };
 
   return (
