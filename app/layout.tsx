@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  title: "프시타(Psitta) — 설명 가능한 AI를 만드는 데이터 AX 기업",
+  title: "프시타(Psitta)",
   description:
     "Activate your data. 데이터 정제 Quaker, 정확도 높은 RAG Conure, 폐쇄형 모델 탑재·파인튜닝 Caique. 프시타(Psittacus Intelligence).",
   keywords: ["데이터 AX", "AX", "설명 가능한 AI", "XAI", "데이터 정제", "합성 데이터", "RAG", "폐쇄형 LLM", "온프레미스 AI", "파인튜닝", "FDE", "Quaker", "Conure", "Caique"],
