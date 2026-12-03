@@ -65,12 +65,6 @@ const evidence = [
     caption: "본선 진출팀 발표 · 토마토대작전",
     objectPosition: "object-center",
   },
-  {
-    src: "/awards/presentation.png",
-    alt: "스마트농업 AI 경진대회 본선 발표평가 현장",
-    caption: "본선 발표평가 (2024.02)",
-    objectPosition: "object-center",
-  },
 ];
 
 const capabilities = [
