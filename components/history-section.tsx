@@ -170,9 +170,9 @@ export default function HistorySection() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="text-white/50 max-w-sm lg:text-right text-base leading-relaxed"
           >
-            2023년 첫 AI 경진대회부터 2026년 상용 서비스까지,
+            2023년 스마트농업 AI 경진대회부터 2026년 상용 서비스까지,
             <br />
-            프시타는 매년 실제로 작동하는 것을 만들어 왔습니다.
+            프시타는 농업 AI · 농업 AX · 농산업 AI 현장에서 실제로 작동하는 것을 만들어 왔습니다.
           </motion.p>
         </div>
 
